@@ -85,7 +85,6 @@ ipython_config.py
 scaledown.egg-info/
 __pycache__/
 .venv/
-.env
 dist/
 build/
 *.pyc
@@ -141,7 +140,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -185,3 +183,5 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+config.bat
+node_modules
